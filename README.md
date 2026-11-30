@@ -1,4 +1,13 @@
-Daily English｜Windows 本機版
+# Daily English｜每日英文挑戰
+
+**[開啟網頁版，直接練習](https://xiaolin20060529.github.io/daily-english/)**
+
+網頁版有 25 篇閱讀、250 題拖曳填空與 1,211 條課綱字彙。學習進度和錯題儲存在目前使用的瀏覽器。首次載入教材後可以離線練習，首次使用 Kokoro 英文語音需連網下載模型。
+
+## Windows 版
+
+[下載含離線語音的 Windows 完整版](https://github.com/xiaolin20060529/daily-english/releases/latest)
+
 
 開始學習
 1. 在 Windows 10／11 x64 上，對下載的 Windows 壓縮檔按右鍵，選「全部解壓縮」。
@@ -26,5 +35,6 @@ Daily English｜Windows 本機版
 程式碼
 完整版的 server.py、web/ 與兩個啟動腳本就是實際使用的程式碼。另附的小型原始碼壓縮檔適合自行修改。安裝標準 Windows Python 3.12 後，即可在原始碼目錄執行 py -3.12 server.py；內建學習功能只使用標準函式庫。需要 Kokoro 時，可從完整版複製 runtime 和 model 資料夾，再使用啟動檔。前端採原生 JavaScript 模組，修改後重新整理即可。
 此版本以 daily-english-2tfg49 的最新儲存快照 1796046351679 移植。僅監聽本機回環位址。原文與課綱來源連結由讀者自行點選開啟。
+
 
 

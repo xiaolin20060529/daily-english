@@ -16,8 +16,8 @@ self.onmessage=({data})=>{
       if(text.length<300){audio=await model.generate(text,{voice,speed});}
       else {
         const chunks=[];let size=0;
-        for await(const part of model.stream(text,{voice,speed,split_pattern:/(?<=[.!?])\s+/})){
-          audio=part.audio;chunks.push(audio.audio);size+=audio.audio.length;
+        for(const sentence of text.split(/(?<=[.!?])\s+/)){
+          audio=await model.generate(sentence,{voice,speed});chunks.push(audio.audio);size+=audio.audio.length;
         }
         const joined=new Float32Array(size);let pos=0;
         for(const samples of chunks){joined.set(samples,pos);pos+=samples.length;}
@@ -31,5 +31,6 @@ self.onmessage=({data})=>{
     }
   });
 };
+
 
 
