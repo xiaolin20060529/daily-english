@@ -1,0 +1,9 @@
+Windows x64 portable distribution
+Python 3.12.10 embeddable distribution — https://www.python.org/downloads/release/python-31210/ (runtime/LICENSE.txt)
+NumPy 2.2.6 — https://pypi.org/project/numpy/2.2.6/ (license in runtime/numpy-2.2.6.dist-info)
+sherpa-onnx and sherpa-onnx-core 1.12.26 — https://github.com/k2-fsa/sherpa-onnx (Apache-2.0)
+ONNX Runtime CPU — https://github.com/microsoft/onnxruntime (MIT)
+Kokoro English 82M v0.19 quantized — https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models (model/LICENSE)
+Kokoro upstream — https://huggingface.co/hexgrad/Kokoro-82M
+eSpeak NG phonemization data — https://github.com/espeak-ng/espeak-ng (GPL-3.0-or-later)
+教材與原始詞庫來源標示保留於個別教材及學習進度頁。
