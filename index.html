@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily English｜每日英文挑戰</title>
+    <link rel="stylesheet" href="./web/src/styles.css" />
+    <link rel="stylesheet" href="./web/src/reading.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <div class="brand">
+          <span class="logo">D<span>.</span></span>
+          <div>Daily English<small>每日英文挑戰</small></div>
+        </div>
+        <nav>
+          <button data-view="home" class="nav active">學習</button
+          ><button data-view="progress" class="nav">學習進度</button><button data-view="review" class="nav">錯題本</button
+          >
+        </nav>
+        <div class="points"><span>✦</span> <b id="xp">0</b> XP</div>
+      </header>
+      <main id="main"></main>
+      <footer>
+        DAILY ENGLISH · 國中基礎詞彙練習 · 學習進度儲存在此瀏覽器 · <a href="https://github.com/xiaolin20060529/daily-english/releases/latest">下載 Windows 版（含 AI 自訂教材）</a>
+      </footer>
+    </div>
+    <script type="importmap">{"imports":{"./web/src/local.js":"./browser-profile.js","./web/src/voice.js":"./browser-voice.js"}}</script>
+    <script type="module">
+      if ('serviceWorker' in navigator) navigator.serviceWorker.register('./site-worker.js').catch(()=>{});
+      try { await import("./web/src/app.js"); }
+      catch { document.getElementById("main").textContent="無法開啟教材。請允許此網站儲存學習資料，再重新整理頁面。"; }
+    </script>
+  </body>
+</html>
+
+
+
