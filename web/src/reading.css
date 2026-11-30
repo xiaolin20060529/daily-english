@@ -1,0 +1,83 @@
+
+/* Reading support and pronunciation cards */
+.translation-tools {
+  display:flex; flex-wrap:wrap; gap:8px; margin:12px 0;
+}
+.translation-tools button {
+  padding:8px 12px; font-size:13px;
+}
+.translation-tools button[aria-pressed="true"] {
+  background:#eee9ff; color:#5e43cc; border-color:#b5a4fa;
+}
+.translation-box {
+  padding:15px 17px; background:#f5f2ff; border:1px solid #e6ddff;
+  border-radius:13px; font-size:15px; line-height:1.9; color:#51466f; margin-bottom:16px;
+}
+.translation-box[hidden] { display:none; }
+.translation-box p { margin:6px 0 0; }
+.word .word-meaning { display:block; color:#77728e; font-size:11px; font-weight:600; margin-top:3px; }
+.phonics-card {
+  background:#f8f7fd; border:1px solid #ebe6f6; border-radius:14px;
+  padding:13px; margin-top:10px;
+}
+.phonics-top { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+.syllable { display:inline-block; background:#eae3ff; border:1px solid #d9ccff;
+  color:#5036bc; border-radius:8px; padding:4px 10px; font-size:19px; font-weight:800; }
+.ipa { color:#746d88; font-size:14px; }
+.phonics-note { margin-top:7px; font-size:13px; line-height:1.75; }
+.pattern { color:#6546db; font-weight:800; }
+.sound-btn { border:1px solid #ddd5ef; background:white; color:#5942b2; border-radius:9px; padding:5px 10px; font-size:13px; font-weight:700; margin-left:auto; }
+
+
+.sentence-pair {display:inline;}
+.sentence-pair:not(.bilingual) .sentence-en {display:inline;}
+.sentence-pair:not(.bilingual)::after {content:' ';}
+.sentence-pair.bilingual {display:block;margin:0 0 4px;padding:0;border:0;}
+.sentence-en {line-height:2.35;}
+.compact-bilingual .sentence-en {line-height:1.6;}
+.sentence-zh {color:#706984;font-size:13px;line-height:1.35;margin:0;overflow-wrap:anywhere;}
+.morph-pieces {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;}
+.morph-piece {display:flex;flex-direction:column;gap:3px;background:#eee8ff;border:1px solid #ded3fc;color:#534094;padding:8px 12px;border-radius:10px;}
+.morph-piece strong {font-size:20px;line-height:1.2;}
+.morph-piece span:last-child {font-size:13px;}
+.morph-plus {color:#8e83a9;font-weight:800;}
+
+
+/* Compact interleaved translations: keep full text and readable spacing. */
+.article.compact-bilingual {margin:10px 0 14px;line-height:1.6;}
+.compact-bilingual .slot {min-height:29px;padding:0 8px;line-height:1.4;}
+.compact-bilingual .sentence-pair:last-child {margin-bottom:0;}
+.voice-settings {display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;background:#f7f5fc;border-radius:12px;margin:0 0 10px;}
+.voice-settings label {margin:0;font-size:13px;}
+.voice-settings select {flex:1;min-width:120px;max-width:100%;padding:7px 10px;border:1px solid #dcd6ed;border-radius:8px;background:white;color:#413657;font-size:13px;}
+.voice-settings button {padding:7px 11px;font-size:13px;}
+.voice-settings .meta:empty {display:none;}
+@media(max-width:700px) {
+  .compact-bilingual .sentence-en {line-height:1.6;}
+  .compact-bilingual .sentence-zh {font-size:13px;}
+  .compact-bilingual .slot {min-height:30px;}
+}
+
+
+#customform select{display:block;width:100%;padding:10px 12px;border:1px solid #dcd6ed;border-radius:10px;background:#fbfaff;color:inherit;}
+#customform [hidden]{display:none;}
+
+
+#word-search{flex:1;min-width:130px;width:auto;}
+#word-status{padding:9px;border:1px solid #ddd6ed;border-radius:9px;background:white;}
+#core-list .explain{padding:9px 0;}
+
+
+#core-voice-status:empty{display:none;}
+#core-voice-status{margin:0 0 8px;}
+.voice-settings .meta{flex-basis:100%;}
+
+@media (min-width: 700px) and (max-height: 1000px) {
+  .panel:not(:has(.score)) > .bank {
+    position: sticky;
+    bottom: 8px;
+    z-index: 2;
+    border: 1px solid #ded8eb;
+    box-shadow: 0 3px 12px #38266818;
+  }
+}
