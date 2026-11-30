@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily English｜每日英文挑戰</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+    <link rel="stylesheet" href="./src/reading.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <div class="brand">
+          <span class="logo">D<span>.</span></span>
+          <div>Daily English<small>每日英文挑戰</small></div>
+        </div>
+        <nav>
+          <button data-view="home" class="nav active">學習</button
+          ><button data-view="progress" class="nav">學習進度</button><button data-view="review" class="nav">錯題本</button
+          ><button data-view="custom" class="nav">自訂教材</button>
+        </nav>
+        <div class="points"><span>✦</span> <b id="xp">0</b> XP</div>
+      </header>
+      <main id="main"></main>
+      <footer>
+        DAILY ENGLISH · 國中基礎詞彙練習 · 學習紀錄儲存於本機 SQLite
+      </footer>
+    </div>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
+
+
